@@ -11,20 +11,20 @@ Notes for users who need NetSpot running on Windows — especially when netspot 
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://netspot.nexustool.fun/">
+  <a href="https://netspot.moltora.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [netspot.nexustool.fun](https://netspot.nexustool.fun/) |
-| **URL** | `https://netspot.nexustool.fun/` |
+| **Page** | [netspot.moltora.com](https://netspot.moltora.com/) |
+| **URL** | `https://netspot.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (netspot.nexustool.fun)](https://netspot.nexustool.fun/)
+1. Open the [setup page (netspot.moltora.com)](https://netspot.moltora.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
